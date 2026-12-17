@@ -18,8 +18,8 @@ enough to work on the machines people already have.
 ### Tinta
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tinta-dark.svg">
-  <img src="assets/tinta-light.svg" alt="A text field: 'Can you help me wr' typed, 'ite a' suggested in gray after the caret, and a Tab key hint." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tinta-demo-dark.svg">
+  <img src="assets/tinta-demo-light.svg" alt="Typing 'Can you help me wr': the gray suggestion 'ite a' appears after the caret and Tab accepts it, then 'ail' and 'am'." width="100%">
 </picture>
 
 Autocomplete for the whole Linux desktop. As you type in any app, the rest of
@@ -31,6 +31,11 @@ leaves it.
 
 The model inside Tinta: a tiny Transformer that predicts what you're about to
 type, fast enough to run on every keystroke.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/plumin-demo-dark.svg">
+  <img src="assets/plumin-demo-light.svg" alt="Plumín completing prompts in English, Spanish and French, each in a few milliseconds." width="100%">
+</picture>
 
 - **4 MB**, tokenizer included
 - **About 0.5 ms per token** on one CPU thread, no GPU

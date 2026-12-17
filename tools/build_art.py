@@ -1,4 +1,4 @@
-# Builds profile/assets/*.svg. Usage: build_art.py RASTER.json OUT_DIR, where RASTER.json
+# Builds profile/assets/banner-*.svg (the demos come from repo_art.py). Usage: build_art.py RASTER.json OUT_DIR, where RASTER.json
 # holds text rasterized in Schibsted Grotesk by a browser (runs per alpha level).
 # Rebuild: python3 tools/build_art.py tools/raster.json profile/assets
 import base64, json, struct, sys
@@ -75,25 +75,3 @@ for theme, pal in THEMES.items():
     '''
     open(f"{OUT}/banner-{theme}.svg", "w").write(banner)
 
-    # Tinta: a text field with a suggestion in gray after an amber caret.
-    typed, ghost, tab = R["typed"], R["ghost"], R["tab"]
-    x0, base = 40, 63
-    cx = x0 + typed["w"] + 3
-    gx = cx + 5
-    kx = gx + ghost["w"] + 18
-    kw = tab["w"] + 26
-    tinta = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 100" width="1280" height="100" role="img" aria-label="Tinta: typing 'Can you help me wr' shows 'ite a' in gray after the caret; Tab accepts it.">
-    <style>
-    .caret {{ animation: blink 1.1s steps(1) infinite; }}
-    @keyframes blink {{ 0%, 55% {{ opacity: 1 }} 56%, 100% {{ opacity: 0 }} }}
-    @media (prefers-reduced-motion: reduce) {{ .caret {{ animation: none }} }}
-    </style>
-    <rect x="1" y="2" width="1278" height="96" rx="14" fill="{FILL}" stroke="{LINE}" stroke-width="1.5"/>
-    {text("typed", x0, base, INK)}
-    <rect class="caret" x="{cx:.1f}" y="{base-31}" width="2.5" height="40" fill="{AMBER}"/>
-    {text("ghost", gx, base, GHOST)}
-    <rect x="{kx:.1f}" y="{base-26}" width="{kw:.1f}" height="34" rx="8" fill="none" stroke="{KEY}" stroke-width="1.5"/>
-    {text("tab", kx + 13, base - 3, MUTED)}
-    </svg>
-    '''
-    open(f"{OUT}/tinta-{theme}.svg", "w").write(tinta)
