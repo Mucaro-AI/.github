@@ -1,6 +1,9 @@
-<p align="center">
-  <a href="https://mucaro.ai"><img src="assets/banner.svg" alt="mucaro. Small models, sharp sight. An AI lab building small models that punch well above their size." width="100%"></a>
-</p>
+<a href="https://mucaro.ai">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="mucaro. Small models, sharp sight. An AI lab building small models that punch well above their size." width="100%">
+  </picture>
+</a>
 
 Mucaro is an AI lab building small models that punch well above their size,
 distilled from the latest research. We're named for the múcaro, a small owl
@@ -14,7 +17,10 @@ enough to work on the machines people already have.
 
 ### Tinta
 
-<img src="assets/tinta.svg" alt="A text field: 'Can you help me wr' typed, 'ite a' suggested in gray after the caret, and a Tab key hint." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tinta-dark.svg">
+  <img src="assets/tinta-light.svg" alt="A text field: 'Can you help me wr' typed, 'ite a' suggested in gray after the caret, and a Tab key hint." width="100%">
+</picture>
 
 Autocomplete for the whole Linux desktop. As you type in any app, the rest of
 the word or phrase appears in gray right after the caret; **Tab** accepts it.
