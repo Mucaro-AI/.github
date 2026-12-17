@@ -1,5 +1,6 @@
 # Builds profile/assets/*.svg. Usage: build_art.py RASTER.json OUT_DIR, where RASTER.json
 # holds text rasterized in Schibsted Grotesk by a browser (runs per alpha level).
+# Rebuild: python3 tools/build_art.py tools/raster.json profile/assets
 import base64, json, struct, sys
 R = json.load(open(sys.argv[1])); OUT = sys.argv[2]
 # Transparent background, so the art sits on GitHub's own page color; one
