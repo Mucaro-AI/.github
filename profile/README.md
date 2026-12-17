@@ -26,11 +26,9 @@ leaves it.
 The model inside Tinta: a tiny Transformer that predicts what you're about to
 type, fast enough to run on every keystroke.
 
-| | |
-|---|---|
-| **Size** | 4 MB, tokenizer included |
-| **Speed** | about 0.5 ms per token on one CPU thread, no GPU |
-| **Keystrokes saved** | 19% in English, 18% in Spanish, 19% in French |
+- **4 MB**, tokenizer included
+- **About 0.5 ms per token** on one CPU thread, no GPU
+- **19% fewer keystrokes** in English, 18% in Spanish, 19% in French
 
 <sub>Keystrokes saved: held-out chat messages replayed as typing, accepting
 every suggestion that matches what comes next.</sub>
